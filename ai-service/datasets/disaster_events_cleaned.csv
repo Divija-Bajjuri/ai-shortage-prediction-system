@@ -1,0 +1,75 @@
+Disaster_Type,Location,Year,Total_Deaths,Total_Affected,Total_Damage_USD
+Glacial lake outburst flood,Uttarakhand state,2021,234.0,0.0,210000.0
+Glacial lake outburst flood,Chamoli District (Uttarakhand State),2021,16.0,24.0,0.0
+Mass movement (wet),Bombay,2021,33.0,0.0,0.0
+Mass movement (wet),"Nigul Sari Village (Kinnaur District, Himachal Pradesh State)",2021,35.0,13.0,0.0
+Storm,"Srikakulam, Vizianagaram, Visakhapatnam, Kalingapatnam , Nizamabad, Hyderabad districts (Andhra Pradesh); Koraput, Malkangiri districts (Odisha); Aurangabad, Latur, Osmanabad, Parbhani, Nanded, Beed, Jalna, Hingoli districts (Maharashtra)",2021,20.0,0.0,0.0
+Flood,"Idukki, Kottayam, Pathanamthitta, Kollam, Achankovil, Thiruvananthapuram(Kerala state)",2021,39.0,3950.0,0.0
+Storm,"Andhra Pradesh, Odisha, south-western West Bengal, Tripura",2021,5.0,2050.0,0.0
+Flood,Uttar Pradesh,2022,0.0,0.0,0.0
+Extreme temperature,Maharashtra state,2023,11.0,330.0,0.0
+Flood,"Himachal Pradesh, Uttarakhand, Delhi, Bihar, Madyah Pradesh, Maharashtra, Chhattisgarh, Gujarat, Punjab, Karnataka, Assam",2023,1529.0,10250000.0,0.0
+Flood,Mulugu District (western Telangana),2023,23.0,0.0,0.0
+Mass movement (wet),Himachal Pradesh and Uttarakhand states,2023,10.0,605.0,0.0
+Mass movement (wet),Mizoram State,2023,26.0,2.0,0.0
+Storm,Gujarat state,2023,24.0,25.0,0.0
+Flood,Assam and Meghalaya states,2024,48.0,2100000.0,0.0
+Storm,"Ganjam, Puri, Mayurbhanj districts (Odisha state)",2025,2.0,3067.0,2900.0
+Storm,"Kheda, Dahod, Vadodara, Ahmedabad, Aravalli, Panchmahal districts (Gujarat state)",2025,14.0,51.0,0.0
+Flood,"Himachal Pradesh, Uttarakhand",2025,140.0,80074.0,0.0
+Flood,"Dehradun, Champawat, Haridwar, Pauri Garhwal, Bageshwar, Pithoragarh, Nainital, and Udham Singh Nagar districts (Uttarakhand State)",2025,33.0,900.0,0.0
+Flood,"Mandi, Solan and Hamirpur districts (Himachal Pradesh); Uttarakhand, Punjab, NewDelhi, Haryana",2023,62.0,5.0,3000.0
+Flood,"Nalbari, Baksa, Lakhimpur, Bajali, Barpet distrcits (Assam);Sikkim",2023,0.0,500000.0,0.0
+Extreme temperature,"Uttar Pradesh, Bihar, Tripura, Odisha",2023,179.0,460.0,0.0
+Storm,"Mizoram, Tripura, and Manipur states",2023,0.0,1000.0,0.0
+Mass movement (wet),"Dharali village (Uttarkashi district, Uttarakhand state)",2025,105.0,0.0,0.0
+Mass movement (wet),Jammu and Kashmir region,2025,41.0,3500.0,0.0
+Storm,Tamil Nadu,2025,3.0,0.0,40000.0
+Mass movement (wet),Chamoli district (Uttarakhand),2025,8.0,219.0,0.0
+Storm,"Chennai city, Ooty town, Vellore city , Puducherry city (Tamil Nadu)",2024,20.0,0.0,0.0
+Storm,Odisha and West Bengal,2024,9.0,3810012.0,73300.0
+Flood,Meghalaya,2024,15.0,0.0,0.0
+Storm,"Bishnupur, Imphal West, Imphal East, Thoubal, Kakching, Tengnoupal, Kangpokpi, Noney, and Churachandpur districts (Manipur state)",2024,1.0,77000.0,0.0
+Storm,"Andra Pradesh, Telangana, Tamil Nadu States",2023,20.0,4390000.0,125000.0
+Glacial lake outburst flood,"Sikkim state Gangtok, Mangan and Pakyong (Bengal state)",2023,178.0,88400.0,0.0
+Storm,Tamil Nadu,2022,0.0,0.0,0.0
+Storm,"Kerala, Karnataka, Goa, Maharashtra, Gujarat, Rajasthan, Delhi, Haryana, Uttar Pradesh and Uttarakhand",2021,198.0,700153.0,1400000.0
+Storm,"Bengale occidental, Odisha",2021,19.0,1625000.0,3000000.0
+Flood,"Pune, Raigada, Satara and Ratnagiri (Maharasthra); Goa, Karnataka, Jharkhand, Bengale, Himachal Pradesh, Uttarakand states",2021,1282.0,375000.0,3100000.0
+Storm,Assam State,2022,20.0,95000.0,0.0
+Flood,"Itanagar distrci (Arunchal Pradesh); Dima Hasao, Cachar, Udalguri District (Assam); East Khasi Hills, Ri-Bhoi Districts (Meghalaya); Nagaland; Bihar; Himachal Pradesh; Madhya Pradesh; Gujarat; Maharasthra",2022,2035.0,1301260.0,4200000.0
+Storm,"Khandwa, Sagar, Satna, Raisen, Narmadapura, Dhar, Ratlam, Ashok Nagar and Damoh (Madhya Pradesh State)",2023,16.0,14.0,0.0
+Mass movement (wet),"Irshalwadi Village (Raigad District, western Maharashtra State)",2023,28.0,200.0,0.0
+Storm,"Khurda, Balangir, Angul, Boudh, Dhenkanal, Gajapati, Jagatsinghpur, and Puri (Odisha State)",2023,12.0,1074.0,0.0
+Flood,"Thoothukudi, Tirunelveli, Kanniyakumari and Tenkasi Districts (Tamil Nadu state)",2023,10.0,0.0,0.0
+Storm,"Unakoti, Sepahijala, Dhalai, South, West, Khowai and Gomati Districts (Tripura state); Una District (Himachal Pradesh State)",2024,4.0,22932.0,0.0
+Mass movement (wet),"Mundakkai, Chooralmala, Attamala, and Noolpuzha villages (Wayanad district, Kerala state)",2024,378.0,3091.0,140000.0
+Storm,Tripura state,2025,2.0,2502.0,0.0
+Flood,"Assam, Arunachal Pradesh, Mizoram, Manipur, Sikkim, Meghalaya Nagaland, Tripura, Meghalaya states",2025,50.0,1441247.0,0.0
+Flood,Kishtwar (Jammu and Kashmir state),2025,98.0,50.0,0.0
+Earthquake,"Kamrup and Nagaon (Sonitpur District, northern Assam State)",2021,2.0,3010.0,0.0
+Flood,"Bihar, Uttar Pradesh, Gujarat, Kerala, Karnataka, Uttarakhand, Maharashtra, Chhattisgarh, West Bengal, and Tripura states",2021,59.0,1000.0,100000.0
+Flood,"Rajkot, Jamnagar, Porbandar, Valsad, Junagadh districts (Gujarat state)",2021,7.0,850000.0,0.0
+Storm,"Koraput and Malkangiri (Odisha); Srikakulam, Vizianagaram, Visakhapatnam districts (Andhra Pradesh); Telengana, Maharashtra, Gujarta",2021,7.0,179000.0,0.0
+Flood,Tamil Nadu,2021,14.0,11000.0,0.0
+Flood,"Chittoor, Kadapa, Anantapur, Nellore districts (Andhra Pradesh)",2021,62.0,74500.0,0.0
+Mass movement (wet),"Tapul village (Noney District, Manipur State); Mumbai",2022,67.0,0.0,0.0
+Flood,"Bongaigaon, Dhemaji and Dibrugarh districts (Assam state)",2021,0.0,7587.0,0.0
+Flood,"Himachal Pradesh, Union Territories of Jammu and Kashmir and Ladakh",2021,37.0,122.0,0.0
+Flood,Nainital (Uttarakhand state),2021,57.0,1402.0,0.0
+Extreme temperature,"Maharashtra State, West Rajasthan",2022,25.0,0.0,0.0
+Flood,"Mandi, Kullu, Shimla districts (Himachal Pradesh)",2024,46.0,0.0,0.0
+Flood,"Himachal Pradesh, Uttarakhand and Jharkhand States",2022,63.0,800000.0,0.0
+Storm,"Barmer, Jalore, Sirohi, Pali, and Rajmasand (Rajasthan); Gujarat",2023,7.0,10000.0,0.0
+Storm,Bombay,2024,16.0,75.0,0.0
+Extreme temperature,"New Delhi; Rajasthan, Bihar, Gujarat, West Rajasthan, Punjab, Haryana, Chandigarh",2024,733.0,25000.0,0.0
+Storm,"Aizawl (Mizoram state); Bengal, Assam, Nagaland, Meghalaya states; West Bengal, Telangana",2024,51.0,2109643.0,0.0
+Flood,"Pratapgarh, Sultanpur, Chandauli, Mainpuri, Prayagraj, Auraiya, Deoria, Hathras, Varanasi and Siddharthnagar districts (Uttar Pradesh); Assam",2024,125.0,1000020.0,0.0
+Flood,Tripura state,2024,26.0,1700000.0,0.0
+Mass movement (wet),"Dipu Dara village (Singtam municipality, Gangtok district, Sikkim state)",2024,10.0,90.0,0.0
+Flood,"Gujarat, Maharashtra, Tripura States",2024,25.0,8007173.0,0.0
+Storm,"Bihar state; Firozabad, Siddharth Nagar, and Sitapur (Uttar Pradesh state)",2025,102.0,0.0,0.0
+Storm,"Rajasthan, Madhya Pradesh, Gujarat, Odisha, Uttarakhand",2025,27.0,33584.0,0.0
+Flood,Punjab state,2025,52.0,400000.0,0.0
+Flood,Darjeeling (West Bengal); Bihar states,2025,32.0,2513.0,2200.0
+Storm,"Konaseema district (Andhra Pradesh); Odisha, and Telangana states",2025,8.0,1800000.0,600000.0

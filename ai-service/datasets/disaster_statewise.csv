@@ -1,0 +1,158 @@
+State,Year,Disaster_Type,Total_Deaths,Total_Affected,Total_Damage_USD
+Uttarakhand,2021,Glacial lake outburst flood,234.0,0.0,210000.0
+Uttarakhand,2021,Glacial lake outburst flood,16.0,24.0,0.0
+Himachal Pradesh,2021,Mass movement (wet),35.0,13.0,0.0
+Andhra Pradesh,2021,Storm,20.0,0.0,0.0
+Maharashtra,2021,Storm,20.0,0.0,0.0
+Odisha,2021,Storm,20.0,0.0,0.0
+Kerala,2021,Flood,39.0,3950.0,0.0
+Andhra Pradesh,2021,Storm,5.0,2050.0,0.0
+Odisha,2021,Storm,5.0,2050.0,0.0
+Tripura,2021,Storm,5.0,2050.0,0.0
+West Bengal,2021,Storm,5.0,2050.0,0.0
+Uttar Pradesh,2022,Flood,0.0,0.0,0.0
+Maharashtra,2023,Extreme temperature,11.0,330.0,0.0
+Assam,2023,Flood,1529.0,10250000.0,0.0
+Bihar,2023,Flood,1529.0,10250000.0,0.0
+Chhattisgarh,2023,Flood,1529.0,10250000.0,0.0
+Gujarat,2023,Flood,1529.0,10250000.0,0.0
+Himachal Pradesh,2023,Flood,1529.0,10250000.0,0.0
+Karnataka,2023,Flood,1529.0,10250000.0,0.0
+Maharashtra,2023,Flood,1529.0,10250000.0,0.0
+Punjab,2023,Flood,1529.0,10250000.0,0.0
+Uttarakhand,2023,Flood,1529.0,10250000.0,0.0
+Telangana,2023,Flood,23.0,0.0,0.0
+Himachal Pradesh,2023,Mass movement (wet),10.0,605.0,0.0
+Uttarakhand,2023,Mass movement (wet),10.0,605.0,0.0
+Mizoram,2023,Mass movement (wet),26.0,2.0,0.0
+Gujarat,2023,Storm,24.0,25.0,0.0
+Assam,2024,Flood,48.0,2100000.0,0.0
+Meghalaya,2024,Flood,48.0,2100000.0,0.0
+Odisha,2025,Storm,2.0,3067.0,2900.0
+Gujarat,2025,Storm,14.0,51.0,0.0
+Himachal Pradesh,2025,Flood,140.0,80074.0,0.0
+Uttarakhand,2025,Flood,140.0,80074.0,0.0
+Uttarakhand,2025,Flood,33.0,900.0,0.0
+Haryana,2023,Flood,62.0,5.0,3000.0
+Himachal Pradesh,2023,Flood,62.0,5.0,3000.0
+Punjab,2023,Flood,62.0,5.0,3000.0
+Uttarakhand,2023,Flood,62.0,5.0,3000.0
+Assam,2023,Flood,0.0,500000.0,0.0
+Sikkim,2023,Flood,0.0,500000.0,0.0
+Bihar,2023,Extreme temperature,179.0,460.0,0.0
+Odisha,2023,Extreme temperature,179.0,460.0,0.0
+Tripura,2023,Extreme temperature,179.0,460.0,0.0
+Uttar Pradesh,2023,Extreme temperature,179.0,460.0,0.0
+Manipur,2023,Storm,0.0,1000.0,0.0
+Mizoram,2023,Storm,0.0,1000.0,0.0
+Tripura,2023,Storm,0.0,1000.0,0.0
+Uttarakhand,2025,Mass movement (wet),105.0,0.0,0.0
+Tamil Nadu,2025,Storm,3.0,0.0,40000.0
+Uttarakhand,2025,Mass movement (wet),8.0,219.0,0.0
+Tamil Nadu,2024,Storm,20.0,0.0,0.0
+Odisha,2024,Storm,9.0,3810012.0,73300.0
+West Bengal,2024,Storm,9.0,3810012.0,73300.0
+Meghalaya,2024,Flood,15.0,0.0,0.0
+Manipur,2024,Storm,1.0,77000.0,0.0
+Tamil Nadu,2023,Storm,20.0,4390000.0,125000.0
+Telangana,2023,Storm,20.0,4390000.0,125000.0
+Sikkim,2023,Glacial lake outburst flood,178.0,88400.0,0.0
+Tamil Nadu,2022,Storm,0.0,0.0,0.0
+Goa,2021,Storm,198.0,700153.0,1400000.0
+Gujarat,2021,Storm,198.0,700153.0,1400000.0
+Haryana,2021,Storm,198.0,700153.0,1400000.0
+Karnataka,2021,Storm,198.0,700153.0,1400000.0
+Kerala,2021,Storm,198.0,700153.0,1400000.0
+Maharashtra,2021,Storm,198.0,700153.0,1400000.0
+Rajasthan,2021,Storm,198.0,700153.0,1400000.0
+Uttar Pradesh,2021,Storm,198.0,700153.0,1400000.0
+Uttarakhand,2021,Storm,198.0,700153.0,1400000.0
+Odisha,2021,Storm,19.0,1625000.0,3000000.0
+Goa,2021,Flood,1282.0,375000.0,3100000.0
+Himachal Pradesh,2021,Flood,1282.0,375000.0,3100000.0
+Jharkhand,2021,Flood,1282.0,375000.0,3100000.0
+Karnataka,2021,Flood,1282.0,375000.0,3100000.0
+Assam,2022,Storm,20.0,95000.0,0.0
+Assam,2022,Flood,2035.0,1301260.0,4200000.0
+Bihar,2022,Flood,2035.0,1301260.0,4200000.0
+Gujarat,2022,Flood,2035.0,1301260.0,4200000.0
+Himachal Pradesh,2022,Flood,2035.0,1301260.0,4200000.0
+Madhya Pradesh,2022,Flood,2035.0,1301260.0,4200000.0
+Meghalaya,2022,Flood,2035.0,1301260.0,4200000.0
+Nagaland,2022,Flood,2035.0,1301260.0,4200000.0
+Madhya Pradesh,2023,Storm,16.0,14.0,0.0
+Maharashtra,2023,Mass movement (wet),28.0,200.0,0.0
+Odisha,2023,Storm,12.0,1074.0,0.0
+Tamil Nadu,2023,Flood,10.0,0.0,0.0
+Himachal Pradesh,2024,Storm,4.0,22932.0,0.0
+Tripura,2024,Storm,4.0,22932.0,0.0
+Kerala,2024,Mass movement (wet),378.0,3091.0,140000.0
+Tripura,2025,Storm,2.0,2502.0,0.0
+Arunachal Pradesh,2025,Flood,50.0,1441247.0,0.0
+Assam,2025,Flood,50.0,1441247.0,0.0
+Manipur,2025,Flood,50.0,1441247.0,0.0
+Meghalaya,2025,Flood,50.0,1441247.0,0.0
+Mizoram,2025,Flood,50.0,1441247.0,0.0
+Nagaland,2025,Flood,50.0,1441247.0,0.0
+Sikkim,2025,Flood,50.0,1441247.0,0.0
+Tripura,2025,Flood,50.0,1441247.0,0.0
+Assam,2021,Earthquake,2.0,3010.0,0.0
+Bihar,2021,Flood,59.0,1000.0,100000.0
+Chhattisgarh,2021,Flood,59.0,1000.0,100000.0
+Gujarat,2021,Flood,59.0,1000.0,100000.0
+Karnataka,2021,Flood,59.0,1000.0,100000.0
+Kerala,2021,Flood,59.0,1000.0,100000.0
+Maharashtra,2021,Flood,59.0,1000.0,100000.0
+Tripura,2021,Flood,59.0,1000.0,100000.0
+Uttar Pradesh,2021,Flood,59.0,1000.0,100000.0
+Uttarakhand,2021,Flood,59.0,1000.0,100000.0
+West Bengal,2021,Flood,59.0,1000.0,100000.0
+Gujarat,2021,Flood,7.0,850000.0,0.0
+Andhra Pradesh,2021,Storm,7.0,179000.0,0.0
+Maharashtra,2021,Storm,7.0,179000.0,0.0
+Odisha,2021,Storm,7.0,179000.0,0.0
+Tamil Nadu,2021,Flood,14.0,11000.0,0.0
+Andhra Pradesh,2021,Flood,62.0,74500.0,0.0
+Manipur,2022,Mass movement (wet),67.0,0.0,0.0
+Assam,2021,Flood,0.0,7587.0,0.0
+Himachal Pradesh,2021,Flood,37.0,122.0,0.0
+Uttarakhand,2021,Flood,57.0,1402.0,0.0
+Maharashtra,2022,Extreme temperature,25.0,0.0,0.0
+Rajasthan,2022,Extreme temperature,25.0,0.0,0.0
+Himachal Pradesh,2024,Flood,46.0,0.0,0.0
+Himachal Pradesh,2022,Flood,63.0,800000.0,0.0
+Jharkhand,2022,Flood,63.0,800000.0,0.0
+Uttarakhand,2022,Flood,63.0,800000.0,0.0
+Gujarat,2023,Storm,7.0,10000.0,0.0
+Rajasthan,2023,Storm,7.0,10000.0,0.0
+Bihar,2024,Extreme temperature,733.0,25000.0,0.0
+Gujarat,2024,Extreme temperature,733.0,25000.0,0.0
+Haryana,2024,Extreme temperature,733.0,25000.0,0.0
+Punjab,2024,Extreme temperature,733.0,25000.0,0.0
+Rajasthan,2024,Extreme temperature,733.0,25000.0,0.0
+Assam,2024,Storm,51.0,2109643.0,0.0
+Meghalaya,2024,Storm,51.0,2109643.0,0.0
+Mizoram,2024,Storm,51.0,2109643.0,0.0
+Nagaland,2024,Storm,51.0,2109643.0,0.0
+Telangana,2024,Storm,51.0,2109643.0,0.0
+West Bengal,2024,Storm,51.0,2109643.0,0.0
+Assam,2024,Flood,125.0,1000020.0,0.0
+Uttar Pradesh,2024,Flood,125.0,1000020.0,0.0
+Tripura,2024,Flood,26.0,1700000.0,0.0
+Sikkim,2024,Mass movement (wet),10.0,90.0,0.0
+Gujarat,2024,Flood,25.0,8007173.0,0.0
+Maharashtra,2024,Flood,25.0,8007173.0,0.0
+Tripura,2024,Flood,25.0,8007173.0,0.0
+Bihar,2025,Storm,102.0,0.0,0.0
+Uttar Pradesh,2025,Storm,102.0,0.0,0.0
+Gujarat,2025,Storm,27.0,33584.0,0.0
+Madhya Pradesh,2025,Storm,27.0,33584.0,0.0
+Odisha,2025,Storm,27.0,33584.0,0.0
+Rajasthan,2025,Storm,27.0,33584.0,0.0
+Uttarakhand,2025,Storm,27.0,33584.0,0.0
+Punjab,2025,Flood,52.0,400000.0,0.0
+Bihar,2025,Flood,32.0,2513.0,2200.0
+West Bengal,2025,Flood,32.0,2513.0,2200.0
+Andhra Pradesh,2025,Storm,8.0,1800000.0,600000.0
+Odisha,2025,Storm,8.0,1800000.0,600000.0
+Telangana,2025,Storm,8.0,1800000.0,600000.0
