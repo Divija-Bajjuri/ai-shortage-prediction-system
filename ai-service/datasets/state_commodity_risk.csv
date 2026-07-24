@@ -1,0 +1,12 @@
+state,commodity,total_events,avg_severity,max_severity,news_risk_score,risk_level
+Delhi,LPG,1,3.0,3,50.0,MEDIUM
+Delhi,Rice,3,3.0,3,60.0,MEDIUM
+Gujarat,Food,1,2.0,2,35.0,LOW
+Maharashtra,Food,1,2.0,2,35.0,LOW
+Pan-India,Diesel,2,3.0,4,55.0,MEDIUM
+Pan-India,Fertilizer,1,2.0,2,35.0,LOW
+Pan-India,Food,49,2.3469387755102042,4,100.0,HIGH
+Pan-India,LPG,9,3.5555555555555554,5,98.33,HIGH
+Pan-India,Petrol,17,2.1176470588235294,4,100.0,HIGH
+Pan-India,Rice,15,2.933333333333333,5,100.0,HIGH
+Telangana,Rice,1,2.0,2,35.0,LOW
