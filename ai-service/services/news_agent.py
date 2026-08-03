@@ -25,9 +25,7 @@ SEARCH_QUERIES = [
     "India import food",
 ]
 
-
 BLACKLIST = [
-
     "cricket",
     "ipl",
     "actor",
@@ -39,8 +37,27 @@ BLACKLIST = [
     "bitcoin",
     "celebrity",
     "entertainment",
-    "bollywood"
+    "bollywood",
+    "football",
+    "tennis",
+    "music",
+    "tv",
+    "series",
+    "box office",
+    "opinion",
+    "editorial",
+    "recipe",
+"restaurant",
+"festival",
+"travel",
+"sports",
+"stock market",
+"share market",
+"startup",
+"mobile",
+"smartphone",
 ]
+
 KEYWORDS = [
     "rice",
     "wheat",
@@ -52,39 +69,41 @@ KEYWORDS = [
     "food",
     "crop",
     "agriculture",
+    "farmer",
+    "harvest",
+    "yield",
     "flood",
     "cyclone",
     "drought",
     "rain",
+    "monsoon",
     "supply",
+    "shortage",
     "warehouse",
     "transport",
+    "logistics",
     "export",
     "import",
-    "logistics",
-    "farmer"
 ]
 
-def is_relevant(title):
 
+def is_relevant(title):
     title = title.lower()
 
     if any(word in title for word in BLACKLIST):
         return False
 
-    return any(word in title for word in KEYWORDS)
+    matches = sum(keyword in title for keyword in KEYWORDS)
+
+    return matches >= 3
 
 
 def collect_news():
-
     all_articles = []
 
     for query in SEARCH_QUERIES:
-
         print(f"Searching: {query}")
-
         articles = get_google_news(query)
-
         all_articles.extend(articles)
 
     df = pd.DataFrame(all_articles)
@@ -96,6 +115,8 @@ def collect_news():
     df.drop_duplicates(subset="link", inplace=True)
 
     df = df[df["title"].apply(is_relevant)]
+
+    df = df.sort_values(by="published", ascending=False)
 
     os.makedirs("datasets", exist_ok=True)
 
