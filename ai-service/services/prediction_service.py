@@ -2,8 +2,6 @@ import joblib
 import pandas as pd
 from pathlib import Path
 
-from services.llm_recommendation_service import LLMRecommendationService
-
 
 class PredictionService:
 
@@ -15,26 +13,28 @@ class PredictionService:
 
     def predict(self, data):
 
+        # Convert input dictionary into DataFrame
         df = pd.DataFrame([data])
 
+        # XGBoost prediction
         prediction = float(
             self.model.predict(df)[0]
         )
 
+        # Determine risk level
         if prediction < 30:
+
             level = "Low"
 
         elif prediction < 60:
+
             level = "Medium"
 
         else:
+
             level = "High"
 
-        llm = LLMRecommendationService.generate(
-            data,
-            prediction
-        )
-
+        # Return ONLY ML prediction results
         return {
 
             "predicted_shortage_risk": round(
@@ -42,13 +42,5 @@ class PredictionService:
                 2
             ),
 
-            "risk_level": level,
-
-            "summary": llm["summary"],
-
-            "main_reasons": llm["main_reasons"],
-
-            "recommendations": llm["recommendations"],
-
-            "government_actions": llm["government_actions"]
+            "risk_level": level
         }

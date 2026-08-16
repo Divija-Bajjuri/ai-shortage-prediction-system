@@ -1,14 +1,35 @@
 from fastapi import FastAPI
 from pydantic import BaseModel
+
 from services.prediction_service import PredictionService
+
+from services.supplier_recommendation_service import (
+    SupplierRecommendationService
+)
+
+from services.llm_recommendation_service import (
+    LLMRecommendationService
+)
+
 
 app = FastAPI(
     title="AI Commodity Shortage Prediction API",
-    version="2.0"
+    version="2.2"
 )
+
+
+# -----------------------------------------
+# Initialize services
+# -----------------------------------------
 
 predictor = PredictionService()
 
+supplier_service = SupplierRecommendationService()
+
+
+# -----------------------------------------
+# Request Model
+# -----------------------------------------
 
 class PredictionRequest(BaseModel):
 
@@ -57,6 +78,10 @@ class PredictionRequest(BaseModel):
     Market_Pressure: float
 
 
+# -----------------------------------------
+# Home Endpoint
+# -----------------------------------------
+
 @app.get("/")
 def home():
 
@@ -66,9 +91,85 @@ def home():
     }
 
 
+# -----------------------------------------
+# Prediction Endpoint
+# -----------------------------------------
+
 @app.post("/predict")
 def predict(request: PredictionRequest):
 
-    result = predictor.predict(request.dict())
+    # Convert request to dictionary
+    input_data = request.dict()
 
-    return result
+    # -------------------------------------
+    # Step 1: XGBoost prediction
+    # -------------------------------------
+
+    prediction_result = predictor.predict(
+        input_data
+    )
+
+    predicted_risk = prediction_result[
+        "predicted_shortage_risk"
+    ]
+
+    risk_level = prediction_result[
+        "risk_level"
+    ]
+
+    # -------------------------------------
+    # Step 2: Supplier recommendations
+    # -------------------------------------
+
+    supplier_recommendations = []
+
+    if predicted_risk >= 30:
+
+        supplier_recommendations = (
+            supplier_service.recommend_suppliers(
+                crop=request.Crop,
+                shortage_state=request.State,
+                top_n=3
+            )
+        )
+
+    # -------------------------------------
+    # Step 3: Gemini recommendations
+    # -------------------------------------
+
+    llm_recommendations = {}
+
+    try:
+
+        llm_recommendations = (
+            LLMRecommendationService.generate(
+                input_data,
+                predicted_risk
+            )
+        )
+
+    except Exception as e:
+
+        llm_recommendations = {
+            "error": "LLM recommendation unavailable",
+            "details": str(e)
+        }
+
+    # -------------------------------------
+    # Step 4: Final response
+    # -------------------------------------
+
+    return {
+
+        "predicted_shortage_risk":
+            predicted_risk,
+
+        "risk_level":
+            risk_level,
+
+        "supplier_recommendations":
+            supplier_recommendations,
+
+        "ai_recommendations":
+            llm_recommendations
+    }
