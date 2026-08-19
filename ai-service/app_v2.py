@@ -14,128 +14,97 @@ from services.llm_recommendation_service import (
 
 app = FastAPI(
     title="AI Commodity Shortage Prediction API",
-    version="2.2"
+    version="3.0"
 )
 
-
-# -----------------------------------------
-# Initialize services
-# -----------------------------------------
-
 predictor = PredictionService()
-
 supplier_service = SupplierRecommendationService()
 
-
-# -----------------------------------------
-# Request Model
-# -----------------------------------------
 
 class PredictionRequest(BaseModel):
 
     Crop: str
     State: str
-    Season: str
+    Year: int
 
     Crop_Area: float
     Crop_Production: float
     Crop_Yield: float
 
-    Year: int
-
-    Avg_rainfall: float
-
     Total_Arrival_Quantity: float
-
     Average_Modal_Price: float
-
-    LPG_Consumption_x: float
 
     Population: float
 
-    LPG_Consumption_y: float
-
+    Disaster_Count: float
     Total_Deaths: float
-
     Total_Affected: float
-
     Total_Damage_USD: float
 
-    News_Risk: float
-
-    News_Confidence: float
-
     Production_Growth: float
-
     Price_Growth: float
+    Arrival_Growth: float
 
-    Rainfall_Anomaly: float
-
-    Disaster_Score: float
-
-    Supply_Score: float
-
-    Market_Pressure: float
-
-
-# -----------------------------------------
-# Home Endpoint
-# -----------------------------------------
 
 @app.get("/")
 def home():
 
     return {
         "message": "AI Commodity Shortage Prediction API",
-        "status": "Running"
+        "status": "Running",
+        "model": "early_warning_xgboost"
     }
 
-
-# -----------------------------------------
-# Prediction Endpoint
-# -----------------------------------------
 
 @app.post("/predict")
 def predict(request: PredictionRequest):
 
-    # Convert request to dictionary
-    input_data = request.dict()
-
-    # -------------------------------------
-    # Step 1: XGBoost prediction
-    # -------------------------------------
+    input_data = request.model_dump()
 
     prediction_result = predictor.predict(
         input_data
     )
 
+    predicted_probability = prediction_result[
+        "predicted_shortage_probability"
+    ]
+
     predicted_risk = prediction_result[
         "predicted_shortage_risk"
+    ]
+
+    shortage_warning = prediction_result[
+        "shortage_warning"
     ]
 
     risk_level = prediction_result[
         "risk_level"
     ]
 
-    # -------------------------------------
-    # Step 2: Supplier recommendations
-    # -------------------------------------
-
     supplier_recommendations = []
 
-    if predicted_risk >= 30:
+    if shortage_warning:
 
-        supplier_recommendations = (
-            supplier_service.recommend_suppliers(
-                crop=request.Crop,
-                shortage_state=request.State,
-                top_n=3
+        try:
+
+            supplier_recommendations = (
+                supplier_service.recommend_suppliers(
+                    crop=request.Crop,
+                    shortage_state=request.State,
+                    top_n=3
+                )
             )
-        )
 
-    # -------------------------------------
-    # Step 3: Gemini recommendations
-    # -------------------------------------
+        except Exception as e:
+
+            supplier_recommendations = [
+                {
+                    "error":
+                        "Supplier recommendation unavailable",
+                    "details":
+                        str(e)
+                }
+            ]
 
     llm_recommendations = {}
 
@@ -143,26 +112,38 @@ def predict(request: PredictionRequest):
 
         llm_recommendations = (
             LLMRecommendationService.generate(
-                input_data,
-                predicted_risk
+                input_data=input_data,
+                prediction=predicted_probability,
+                supplier_recommendations=
+                    supplier_recommendations
             )
         )
 
     except Exception as e:
 
         llm_recommendations = {
-            "error": "LLM recommendation unavailable",
-            "details": str(e)
+            "error":
+                "LLM recommendation unavailable",
+            "details":
+                str(e)
         }
-
-    # -------------------------------------
-    # Step 4: Final response
-    # -------------------------------------
 
     return {
 
+        "commodity": request.Crop,
+
+        "state": request.State,
+
+        "year": request.Year,
+
+        "predicted_shortage_probability":
+            predicted_probability,
+
         "predicted_shortage_risk":
             predicted_risk,
+
+        "shortage_warning":
+            shortage_warning,
 
         "risk_level":
             risk_level,

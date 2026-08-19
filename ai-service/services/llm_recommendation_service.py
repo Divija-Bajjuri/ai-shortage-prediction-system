@@ -31,17 +31,17 @@ class LLMRecommendationService:
             supplier_text = "\n".join(
                 [
                     (
-                        f"- {supplier['state']}: "
+                        f"- {supplier.get('state', 'Unknown')}: "
                         f"supplier score "
-                        f"{supplier['supplier_score']}, "
+                        f"{supplier.get('supplier_score', 'N/A')}, "
                         f"production "
-                        f"{supplier['production']}, "
+                        f"{supplier.get('production', 'N/A')}, "
                         f"market arrivals "
-                        f"{supplier['market_arrivals']}, "
+                        f"{supplier.get('market_arrivals', 'N/A')}, "
                         f"shortage risk "
-                        f"{supplier['shortage_risk']}, "
+                        f"{supplier.get('shortage_risk', 'N/A')}, "
                         f"market pressure "
-                        f"{supplier['market_pressure']}"
+                        f"{supplier.get('market_pressure', 'N/A')}"
                     )
                     for supplier in supplier_recommendations
                 ]
@@ -88,8 +88,8 @@ Crop:
 State:
 {input_data["State"]}
 
-Season:
-{input_data["Season"]}
+Year:
+{input_data["Year"]}
 
 Crop Area:
 {input_data["Crop_Area"]}
@@ -100,12 +100,6 @@ Crop Production:
 Crop Yield:
 {input_data["Crop_Yield"]}
 
-Year:
-{input_data["Year"]}
-
-Average Rainfall:
-{input_data["Avg_rainfall"]}
-
 Market Arrival Quantity:
 {input_data["Total_Arrival_Quantity"]}
 
@@ -115,11 +109,17 @@ Average Modal Price:
 Population:
 {input_data["Population"]}
 
-News Risk:
-{input_data["News_Risk"]}
+Disaster Count:
+{input_data["Disaster_Count"]}
 
-News Confidence:
-{input_data["News_Confidence"]}
+Total Deaths:
+{input_data["Total_Deaths"]}
+
+Total Affected:
+{input_data["Total_Affected"]}
+
+Total Damage USD:
+{input_data["Total_Damage_USD"]}
 
 Production Growth:
 {input_data["Production_Growth"]}
@@ -127,23 +127,14 @@ Production Growth:
 Price Growth:
 {input_data["Price_Growth"]}
 
-Rainfall Anomaly:
-{input_data["Rainfall_Anomaly"]}
+Arrival Growth:
+{input_data["Arrival_Growth"]}
 
-Disaster Score:
-{input_data["Disaster_Score"]}
+Predicted Shortage Probability:
+{prediction:.4f}
 
-Supply Score:
-{input_data["Supply_Score"]}
-
-Market Pressure:
-{input_data["Market_Pressure"]}
-
-Predicted Shortage Risk:
-{prediction:.2f}
-
-RISK LEVEL:
-Based on the predicted shortage risk supplied by the system.
+Predicted Shortage Risk Percentage:
+{prediction * 100:.2f}%
 
 POTENTIAL SUPPLIER STATES:
 
