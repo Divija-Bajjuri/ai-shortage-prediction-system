@@ -12,14 +12,28 @@ from services.llm_recommendation_service import (
 )
 
 
+# =========================================================
+# FASTAPI APPLICATION
+# =========================================================
+
 app = FastAPI(
     title="AI Commodity Shortage Prediction API",
-    version="3.0"
+    version="4.0"
 )
 
+
+# =========================================================
+# SERVICES
+# =========================================================
+
 predictor = PredictionService()
+
 supplier_service = SupplierRecommendationService()
 
+
+# =========================================================
+# REQUEST MODEL
+# =========================================================
 
 class PredictionRequest(BaseModel):
 
@@ -27,24 +41,10 @@ class PredictionRequest(BaseModel):
     State: str
     Year: int
 
-    Crop_Area: float
-    Crop_Production: float
-    Crop_Yield: float
 
-    Total_Arrival_Quantity: float
-    Average_Modal_Price: float
-
-    Population: float
-
-    Disaster_Count: float
-    Total_Deaths: float
-    Total_Affected: float
-    Total_Damage_USD: float
-
-    Production_Growth: float
-    Price_Growth: float
-    Arrival_Growth: float
-
+# =========================================================
+# HOME ENDPOINT
+# =========================================================
 
 @app.get("/")
 def home():
@@ -52,17 +52,26 @@ def home():
     return {
         "message": "AI Commodity Shortage Prediction API",
         "status": "Running",
-        "model": "early_warning_xgboost"
+        "model": "xgboost_early_warning_v3",
+        "warning_threshold": 0.30
     }
 
+
+# =========================================================
+# PREDICTION ENDPOINT
+# =========================================================
 
 @app.post("/predict")
 def predict(request: PredictionRequest):
 
-    input_data = request.model_dump()
+    # -----------------------------------------------------
+    # 1. RUN ML PREDICTION
+    # -----------------------------------------------------
 
     prediction_result = predictor.predict(
-        input_data
+        crop=request.Crop,
+        state=request.State,
+        target_year=request.Year
     )
 
     predicted_probability = prediction_result[
@@ -80,6 +89,19 @@ def predict(request: PredictionRequest):
     risk_level = prediction_result[
         "risk_level"
     ]
+
+    feature_year = prediction_result[
+        "feature_year"
+    ]
+
+    features_used = prediction_result[
+        "features_used"
+    ]
+
+
+    # -----------------------------------------------------
+    # 2. SUPPLIER RECOMMENDATIONS
+    # -----------------------------------------------------
 
     supplier_recommendations = []
 
@@ -101,10 +123,34 @@ def predict(request: PredictionRequest):
                 {
                     "error":
                         "Supplier recommendation unavailable",
+
                     "details":
                         str(e)
                 }
             ]
+
+
+    # -----------------------------------------------------
+    # 3. PREPARE DATA FOR AI RECOMMENDATIONS
+    # -----------------------------------------------------
+
+    input_data = {
+
+        "Crop": request.Crop,
+
+        "State": request.State,
+
+        "Year": request.Year,
+
+        "Feature_Year": feature_year,
+
+        **features_used
+    }
+
+
+    # -----------------------------------------------------
+    # 4. GEMINI / LLM RECOMMENDATIONS
+    # -----------------------------------------------------
 
     llm_recommendations = {}
 
@@ -112,8 +158,11 @@ def predict(request: PredictionRequest):
 
         llm_recommendations = (
             LLMRecommendationService.generate(
+
                 input_data=input_data,
+
                 prediction=predicted_probability,
+
                 supplier_recommendations=
                     supplier_recommendations
             )
@@ -122,19 +171,32 @@ def predict(request: PredictionRequest):
     except Exception as e:
 
         llm_recommendations = {
+
             "error":
                 "LLM recommendation unavailable",
+
             "details":
                 str(e)
         }
 
+
+    # -----------------------------------------------------
+    # 5. FINAL RESPONSE
+    # -----------------------------------------------------
+
     return {
 
-        "commodity": request.Crop,
+        "commodity":
+            request.Crop,
 
-        "state": request.State,
+        "state":
+            request.State,
 
-        "year": request.Year,
+        "year":
+            request.Year,
+
+        "feature_year_used":
+            feature_year,
 
         "predicted_shortage_probability":
             predicted_probability,
